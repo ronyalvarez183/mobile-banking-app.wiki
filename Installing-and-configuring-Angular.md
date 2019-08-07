@@ -1,0 +1,30 @@
+Angular is a JavaScript framework for building web applications and apps in JavaScript, html, and TypeScript, which is a superset of JavaScript. Angular provides built-in features for animation, http service, and materials which in turn has features such as auto-complete, navigation, toolbar, menus, etc.
+<br>
+
+I needed to install the following dependencies before installing Angular:
+* NodeJS & NPM (Node Package Manager)
+* Angular CLI
+
+First I made sure I didn't have any of those dependencies installed on my machine.
+
+![dependencies not installed](https://lh3.googleusercontent.com/sAIaRYiU8rL07q9EcYc3TsqYQKY-zEC406-EjdkAgGJ4cpTFA9PbWNTkVOxZi9qtQBcdQ_r2VVPkQqQ9aIodVy-cxmPCeZdD4FRwhyWrr4Zt_qyNpzLLe_w2JqIhr3wEMVBNvcwhD4WLpfhknI9eESpiL9I0aPaH01CdO6XnH92OiVzi266-VUBL_q2c-8NE4JAdUcGnoExGVJ4yMPpVCvVi10vBpsHfzCg4Co-Q-8qJzV7fMrKtw_uF-nNHOr_m_NpuIDT3UAkyksguqoyDSngscdv6ojbWRGF9RsU0GCAwO9xirUTjATaq9OdZQrEl7uMUDJhTuA_E_59VMvAHcDCv2MtSf6wYMNcMKhFVk0yx2-JqPuc34625GVWhshuol_HLKQhG1MwDKPZsr_D26hk_npqDNE0jZHqEYMsabMiqp_U8h4w7h7T0XO0BBM_Bwv5_ZiH9NUi5paSVwaQo51jKa4cX_OfCMgfWV7ZdyPXDHx1ihXPx944sUSqGxGmK7FSLVtct9wCUZUulxjRqxnOcJ40hPACBjUGzRRKE9Oo38ShhfRF5DRIhffvyakspOlWZtwchWPra2b9OdgGsm0HZm4_PNPTXOld1P5SiB_ViVoygyqMCE6D8QlpadajYVI12HyY2jnfsechi6x2sMwr4o2HQNPc=w1100-h638-no)
+
+Then I went to this website to download Node.js:
+* https://nodejs.org/en/download/
+
+After that I installed Node.js on my computer.
+
+![nodejs install complete](https://lh3.googleusercontent.com/LeJV-2dtU0udYJToAmOn9wqK0dpAyWYod_0VUR4Lb_2hq2dpn0MYjQJ2Pp6IzHHcQUVce_rHY_LlvDRubPcOwknynyz3CM6ApemZu95HehlHi9FAz6OBIEBIcCGddzw9FmaFDZQU4ug8GKQE9qiJ2iijdw7KrKm7B7xRIYEkskB1ua0uxpBTzW8miamq52pNI_-PFohRuFnXHae9hT4HUxY3JVhJlc-0UW9rC1OW5I4PLTas6IU_gRtDHg7PRV5QfeWQOR0EG2cjJ8dH2T2BIQDA65t6KlOTyxdkwww-1Ao7uOYNGGKL6ekj7hG6vsK2mGCnGWKXhWKUlVPNBSY09-nKtDIZBMkVOSrxQlKMd4igMyYEXhuIl1nWhtXZjGUYuNW29IST75xIXlWb4ZR1-vz8048KOjxpRey6PXyYv8uRbotVWeB6eHhYOYEDkh7U8S0MXA4MlgUUh_Kuz4cK642qNICRSoACe1IOE3xtx5P1Fb0j2omAh6o_0vRgDVHVlPcYQfQSqp_TfybW7c3r_sSgLwX9EW9jJ1Czmf3viS4DpWhrM0Dl3J-KggyPmGbc5K87_vI1AnWvvKpCAGQHd5DEwKQxWO_1MF8e3_LUyXHH33TpsLM_Iz7wWi4dPD50a2sFxfeGB3E9vB6KV92VqOsj8BdFs3g=w615-h481-no)
+
+And I ran the following command from the terminal to make sure it was successfully installed:
+<br>
+`node -v`
+
+After that I went ahead and used npm to install the angular cli using the following command:
+<br>
+`npm install -g @angular/cli`
+
+![angular cli install](https://lh3.googleusercontent.com/0dnLIz5DDgYpMIOjFy8d3jqyPqLsJhVQEnImIaZ-RdM72UiEteIquBvO54vvK_O2_aDx-FV6M9mn0OEKN9xJrJznvvpiRk_8iYdvDpjW0ny95kTpVvFe175aI34w5jtLlsAt24US2S4meMKqR_KENJb2XKWCfmNL6nF4EXHrH5SENtGETf8dHDztWM0_Vdu2C31dY7wPYs-MRTaz9tGdDCZfIpLVeBXKy8UulcjCcXjUtMDCZMbfupwLYbjg9xHoPB3VCe468kBSjEXtZkBSwXK6FipoldcT2qr8eAyyevQgUv5hFnLCZgFKMRB6Xa6XXFxaCnqMoMYL77HsdrIRVdmAlu4dxeSnn6gGM-T0wCmKeoVrEONIltmTeegvfrrnZseYW45a3IJsFliSgEXaYj4Tk2ePEHh8f1KHnB05HWSb3QVA3sHNQJx1anAE-YAJXoPIra7Wnu4A5tO10ux-M98yXIPQdM4WL_8V1qujz1sQVEsQ4hy6lz6vVA4yy6_VWEgK6Pv33fYpmDaAFEDfWyFnkZHLqghLPaZyZw5arMEfhigiLHjw5BvRTw007ApA--U7GeilXxde1IDoOpCxhs5jhKGmGDE-RAqyNjL9TJ9EJAlB9hZKQ_JE2eRQ2i_knjgqS5RNVqSEYGc88izjZCwZ-WVlL5I=w1093-h637-no)
+
+And that was it. After that I was able to start using Angular.
+
